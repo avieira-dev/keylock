@@ -1,0 +1,28 @@
+# =======================
+# Arduino IDE
+# =======================
+.idea/
+.vscode/
+*.bak
+*.tmp
+
+# =======================
+# Compiled files
+# =======================
+*.elf
+*.hex
+*.bin
+*.o
+*.d
+
+# =======================
+# Build directories
+# =======================
+build/
+cmake-build-*/
+
+# =======================
+# Operating system files
+# =======================
+.DS_Store
+Thumbs.db
