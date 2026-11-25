@@ -254,11 +254,11 @@ keylock/
 
 ## Author
 
-**Alexandre Vieira**
+**Alexandre Vieira**  
 GitHub: [@avieira-dev](https://github.com/avieira-dev)
 
 ---
 
 ## License
 
-Distributed under the [MIT License](LICENSE). See the `LICENSE` file for details.
+Distributed under the `MIT License`. See the [LICENSE](LICENSE) file for details.
