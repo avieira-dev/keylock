@@ -12,15 +12,6 @@
 
 ---
 
-## About This Project
-
-> [!IMPORTANT]  
-> **Educational / hobby project.** KeyLock is a personal project born from my curiosity about **electronics and embedded systems**. It was built purely for learning and experimentation, and it **does not reflect my professional field of work**.
->
-> The code and hardware design favor **clarity and exploration** over production-grade security or robustness.
-
----
-
 ## Table of Contents
 
 - [About This Project](#about-this-project)
@@ -45,6 +36,15 @@
 - [Roadmap](#roadmap)
 - [Author](#author)
 - [License](#license)
+
+---
+
+## About This Project
+
+> [!IMPORTANT]
+> **Educational / hobby project.** KeyLock is a personal project born from my curiosity about **electronics and embedded systems**. It was built purely for learning and experimentation, and it **does not reflect my professional field of work**.
+>
+> The code and hardware design favor **clarity and exploration** over production-grade security or robustness.
 
 ---
 
@@ -126,7 +126,7 @@ The project uses the following Arduino libraries:
 - **Adafruit SSD1306:** OLED display driver.
 - **Keypad:** Matrix keypad interface.
 
-> [!NOTE]  
+> [!NOTE]
 > The **Wire** library (I2C communication) is bundled with the Arduino IDE, and **string.h** comes from the C standard library, so neither needs to be installed separately.
 
 ### Installation
@@ -170,7 +170,7 @@ const char password[] = "70707070";
 
 To use a different password, change this value to any other 8-digit string.
 
-> [!WARNING]  
+> [!WARNING]
 > **Security notice:** The password is stored **in plain text inside the firmware source code**. This is acceptable for an educational project, but it is **not suitable for production-grade** access control systems.
 
 ### Authentication Results
@@ -180,7 +180,7 @@ To use a different password, change this value to any other 8-digit string.
 | **Success** | The green LED turns on and the display indicates successful authentication.                    |
 | **Error**   | The red LED turns on, the display indicates failed authentication, and the buzzer beeps twice. |
 
-> [!NOTE]  
+> [!NOTE]
 > The result screen stays visible for **10 seconds** before the system returns to the password input state.
 
 ---
